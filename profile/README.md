@@ -62,7 +62,7 @@ Every series we build targets three goals:
 
 ## 🧠 Tech stack
 
-**Core languages**
+**Our languages**
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00c9b1"/>
